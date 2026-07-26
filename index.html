@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sistema de Gestión de Inventarios</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- ENCABEZADO -->
+    <header class="encabezado">
+      <div class="logo-titulo">
+        <div class="lado-izquierdo">
+          <img src="images/logo.svg" alt="logo del Sistema" class="logo" />
+        </div>
+        <div class="lado-derecho">
+          <h1>SISTEMA DE GESTION DE INVENTARIO</h1>
+        </div>
+      </div>
+    </header>
+
+    <div class="linea-verde"></div>
+
+    <!-- MENÚ DE NAVEGACIÓN -->
+    <nav class="menu">
+      <ul>
+        <li><a href="#" onclick="mostrarInicio()">Inicio</a></li>
+        <li><a href="#" onclick="mostrarproductos()">Productos</a></li>
+        <li><a href="#" onclick="mostrarProveedores()">Proveedores</a></li>
+        <li><a href="#" onclick="mostrarVentas()">Ventas</a></li>
+        <li><a href="#" onclick="mostrarContactos()">Contactos</a></li>
+      </ul>
+    </nav>
+
+    <main class="contenido-principal">
+      <div id="contenido"></div>
+    </main>
+
+    <!-- pie de pagina-->
+    <footer class="pie-de-pagina">
+      <div class="contenedor-footer">
+        <p>@ 2025 - Sistema de Gestor de Inventarios.</p>
+        <p>Todos los derechos reservados / politicas de privacidad</p>
+      </div>
+    </footer>
+    <script>
+      function mostrarproductos() {
+        document.getElementById("contenido").innerHTML = `
+                           <h2>Productos</h2>
+                           <input type="number" placeholder="ID"><br><br>
+                           <input type="text" placeholder="Producto"><br><br>
+                           <input type="number" placeholder="Descripción"><br><br>
+                           <input type="number" placeholder="Precio"><br><br>
+                          <input type="number" placeholder="Stock"><br><br>
+                          <input type="number" placeholder="ID_Categoria"><br><br>
+                           <button>Guardar</button>
+
+
+                       `;
+      }
+      function mostrarInicio() {
+        document.getElementById("contenido").innerHTML = `
+               <h2>Iniciar sesión</h2>
+
+               <input type="text" placeholder="Usuario"><br><br>
+               <input type="password" placeholder="Nombre"><br><br>
+               <input type="password" placeholder="Contraseña"><br><br>
+               <input type="password" placeholder="Correo"><br><br>
+               <input type="password" placeholder="Rol"><br><br>
+
+              <button onclick="mostrarproductos()">Iniciar sesión</button>
+
+               
+             `;
+      }
+
+      function mostrarProveedores() {
+        document.getElementById("contenido").innerHTML = `
+    <h2>Proveedores</h2>
+
+    <input type="number" placeholder="ID"><br><br>
+    <input type="text" placeholder="Nombre"><br><br>
+    <input type="text" placeholder="Contacto"><br><br>
+    <input type="number" placeholder="Teléfono"><br><br>
+    <input type="text" placeholder="Dirección"><br><br>
+
+    <button>Guardar</button>
+  `;
+      }
+      function mostrarVentas() {
+        document.getElementById("contenido").innerHTML = `
+    <h2>Ventas</h2>
+
+    <input type="number" placeholder="ID"><br><br>
+    <input type="date" placeholder="Fecha"><br><br>
+    <input type="number" placeholder="ID Cliente"><br><br>
+    <input type="number" placeholder="ID Usuario"><br><br>
+
+    <button>Guardar</button>
+  `;
+      }
+
+      function mostrarContactos() {
+        document.getElementById("contenido").innerHTML = `
+    <h2>Contactos</h2>
+
+    <h3>Formulario</h3>
+    <input type="text" placeholder="Nombre"><br><br>
+    <input type="email" placeholder="Correo"><br><br>
+    <input type="text" placeholder="Mensaje"><br><br>
+
+    <button>Enviar</button>
+
+    <h3>Redes Sociales</h3>
+    <p>Facebook</p>
+    <p>Instagram</p>
+    <p>WhatsApp</p>
+  `;
+      }
+
+      function mostrarContactos() {
+        document.getElementById("contenido").innerHTML = `
+    <h2>Contactos</h2>
+
+    <h3>Formulario</h3>
+    <input type="text" placeholder="Nombre"><br><br>
+    <input type="email" placeholder="Correo"><br><br>
+    <input type="text" placeholder="Mensaje"><br><br>
+
+    <button>Enviar</button>
+
+    <h3>Redes Sociales</h3>
+    <p>Facebook</p>
+    <p>Instagram</p>
+    <p>WhatsApp</p>
+  `;
+      }
+    </script>
+  </body>
+</html>
