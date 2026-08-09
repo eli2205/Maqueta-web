@@ -29,6 +29,7 @@
         <li><a href="#" onclick="mostrarproductos()">Productos</a></li>
         <li><a href="#" onclick="mostrarProveedores()">Proveedores</a></li>
         <li><a href="#" onclick="mostrarVentas()">Ventas</a></li>
+        <li><a href="#" onclick="mostrarCliente()">Cliente</a></li>
         <li><a href="#" onclick="mostrarContactos()">Contactos</a></li>
       </ul>
     </nav>
@@ -53,7 +54,7 @@
                            <input type="number" placeholder="Descripción"><br><br>
                            <input type="number" placeholder="Precio"><br><br>
                           <input type="number" placeholder="Stock"><br><br>
-                          <input type="number" placeholder="ID_Categoria"><br><br>
+                          <input type="number" placeholder="Categoria"><br><br>
                            <button>Guardar</button>
 
 
@@ -64,10 +65,10 @@
                <h2>Iniciar sesión</h2>
 
                <input type="text" placeholder="Usuario"><br><br>
-               <input type="password" placeholder="Nombre"><br><br>
+               <input type="number" placeholder="Nombre"><br><br>
                <input type="password" placeholder="Contraseña"><br><br>
-               <input type="password" placeholder="Correo"><br><br>
-               <input type="password" placeholder="Rol"><br><br>
+               <input type="email" placeholder="Correo"><br><br>
+               <input type="number" placeholder="Rol"><br><br>
 
               <button onclick="mostrarproductos()">Iniciar sesión</button>
 
@@ -97,6 +98,20 @@
     <input type="number" placeholder="ID Cliente"><br><br>
     <input type="number" placeholder="ID Usuario"><br><br>
 
+    <button>Guardar</button>
+  `;
+      }
+
+      function mostrarCliente() {
+        document.getElementById("contenido").innerHTML = `
+    <h2>Cliente</h2>
+
+  
+    
+    <input type="number" placeholder="ID Cliente"><br><br>
+    <input type="number" placeholder="Nombre"><br><br>
+<input type="number" placeholder="Telefono"><br><br>
+<input type="email" placeholder="Correo"><br><br>
     <button>Guardar</button>
   `;
       }
